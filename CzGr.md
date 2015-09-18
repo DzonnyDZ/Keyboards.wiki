@@ -1,4 +1,6 @@
 # CzGr - Greek Phonetic Keyboard / Řecká fonetická klávesnice
+* QWERTZ / ΧΩΕΡΤΖ
+
 ## Basic
 ![Basic](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290163)
 ## Shift
