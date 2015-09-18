@@ -1,4 +1,6 @@
 # CZsInt - Czech International Keyboard / Česká mezinárodní klávesnice
+* QWERTZ
+
 ## Basic
 ![Basic](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290089)
 ## Shift
