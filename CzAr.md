@@ -1,0 +1,1 @@
+[For the time being, please refer to the original page on CodePlex](https://keyboards.codeplex.com/wikipage?title=CzAr&referringTitle=Documentation)
