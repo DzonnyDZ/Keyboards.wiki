@@ -1,4 +1,6 @@
 # CzAr - Arabic Phonetic Keyboard (Arabská fonetická klávesnice)
+* QWERTZ (قوېرتز)
+
 ## Basic
 ![Basic](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290080)
 ## Shift
