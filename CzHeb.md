@@ -1,4 +1,6 @@
 # CzHeb - Hebrew Phonetic Keyboard / Hebrejská fonetická klávesnice
+* QWERTZ / קש׆רטז
+
 ## Basic
 ![Basic](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290120)
 ## Shift
