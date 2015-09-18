@@ -1,0 +1,20 @@
+# CzRus - Russian Phonetic Keyboard / Ruská fonetická klávesnice
+* Comes in 4 layouts | Přichází ve čtyřech rozloženích
+* QWERTY vs. QWERTZ
+* Laptop-freidndly/dektop-fiendly | Vhodné pro notebooky / vhodné pro velké klávesnice
+
+* CzRusQZCp - QWERTZ/ЮЩЕРЗ with uppercase row on shift / s velkými písmeny v horní řadě při zmáčknutém shiftu
+* CzRusQZNm - QWERTZ/ЮЩЕРЗ with numeric row on shift / s čísly v horní řadě při zmáčknutém shiftu
+* CzRusQYCp - QWERTY/ЮЩЕРЫ with uppercase row on shift / s velkými písmeny v horní řadě při zmáčknutém shiftu
+* CzRusQYNm - QWERTY/ЮЩЕРЫ with numeric row on shift / s čísly v horní řadě při zmáčknutém shiftu
+
+| Shift | AltGr | Caps | QWERTZ Caps | QWERTZ Numeric | QWERTY Caps | QWERTY Numeric |
+| ------|-------|------|-------------|----------------|-------------|-----------------|
+| ◌ | ◌ | ◌ | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290523) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290532) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290506) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290515) |
+| ● | ◌ | ◌ | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290528) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290536) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290510) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290519) |
+| ◌ | ● | ◌ | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290524) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290533) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290507) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290516) |
+| ● | ● | ◌ | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290529) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290537) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290511) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290520) |
+| ◌ | ◌ | ● | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290526) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290535) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290509) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290518) |
+| ● | ◌ | ● | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290531) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290539) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290514) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290522) |
+| ◌ | ● | ● | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290525) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290534) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290508) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290517) |
+| ● | ● | ● | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290530) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290538) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290513) | ![kb](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290521) |
