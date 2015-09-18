@@ -7,10 +7,10 @@
 * [Známé problémy](cs-Known bugs)
 
 ## English
-* [FAQ](cs-FAQ)
-* [Setup](cs-Setup)
-* [Configuration](cs-Config)
-* [Known issues](cs-Known bugs)
+* [FAQ](en-FAQ)
+* [Setup](en-Setup)
+* [Configuration](en-Config)
+* [Known issues](en-Known bugs)
 
 ## Rozložení / layouts
 * [Arabské/Arabic](CzAr)
