@@ -1,4 +1,6 @@
 # CzArm - Armenian Phonetic Keyboard / Arménská fonetická klávesnice
+* QWERTZ/ՕՒԵՐՏԶ
+
 ## Basic
 ![Basic](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290741)
 ## Shift
