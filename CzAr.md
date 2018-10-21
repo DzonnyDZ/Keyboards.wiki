@@ -1,19 +1,11 @@
 # CzAr - Arabic Phonetic Keyboard (Arabská fonetická klávesnice)
-* QWERTZ (قوېرتز)
+* QWERTZ (قوە‎رتز)
 
 ## Basic
-![Basic](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290080)
+![basic](https://raw.githubusercontent.com/DzonnyDZ/Keyboards/master/CzAr/CzAr.jpg)
 ## Shift
-![Shift](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290084)
+![Shift](https://raw.githubusercontent.com/DzonnyDZ/Keyboards/master/CzAr/CzArShft.jpg)
 ## AltGr
-![AltGr](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290081)
+![AltGr](https://raw.githubusercontent.com/DzonnyDZ/Keyboards/master/CzAr/CzArAltGr.jpg)
 ## Shift+AltGr
-![Shift+AltGr](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290085)
-## Caps Lock
-![Caps Lock](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290083)
-## Caps Lock, Shift
-![Caps Lock, Shift](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290087)
-## Caps Lock, AltGr
-![Caps Lock, AltGr](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290082)
-## Caps Lock, Shift+AltGr
-![Caps Lock, Shift+AltGr](http://download-codeplex.sec.s-msft.com/Download?ProjectName=keyboards&DownloadId=290086)
+![Shift+AltGr](https://raw.githubusercontent.com/DzonnyDZ/Keyboards/master/CzAr/CzArShftAltGr.jpg)
